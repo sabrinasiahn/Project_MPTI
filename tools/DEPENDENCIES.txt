@@ -1,0 +1,6 @@
+﻿Portable OCR dependencies, copied from this PC's installed software:
+Tesseract OCR: https://github.com/tesseract-ocr/tesseract (Apache 2.0)
+Leptonica and DLL dependencies retain their respective upstream licenses.
+English/Indonesian traineddata: https://github.com/tesseract-ocr/tessdata_fast (Apache 2.0)
+Ghostscript 10.06.0: https://ghostscript.com/ (GNU Affero General Public License v3, or commercial license).
+These are separate local command-line programs; see upstream license/source terms before redistribution. This private handoff does not change upstream licenses.

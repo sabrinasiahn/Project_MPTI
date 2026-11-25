@@ -1,0 +1,414 @@
+{
+  "app/Services/PbtTools.php": {
+    "sha256": "0b0431eca36ea80fe7f99998df0347369cb71b3f877f0f87a2f4691b8863f327",
+    "bytes": 8466
+  },
+  "app/Services/PbtOcr.php": {
+    "sha256": "f901ed44fe79e347a97db3c059453626bce67436f057cafaa41c92074f9825bf",
+    "bytes": 3122
+  },
+  "app/Services/GeminiClient.php": {
+    "sha256": "d94b99e6e2e075ef7bbbaf743091c35be1f94d716ba92bfd7a4567b97e58bba9",
+    "bytes": 3376
+  },
+  "app/Services/SourceImport.php": {
+    "sha256": "1e9b9a0d3ddf5063cf2885dc04da840412dc75e121f227004941ec4b11399c8f",
+    "bytes": 1126
+  },
+  "app/Services/DocumentReader.php": {
+    "sha256": "ea75027e9233d49a2ad2f49f70c80bf288ad40eb73ffc6504c5452237dd02108",
+    "bytes": 3616
+  },
+  "app/Rules/PasswordKuat.php": {
+    "sha256": "63b479c51dedb0cc4ce8289c5e3e81a8a18687b51ef65e4cbc44e8455c091cb8",
+    "bytes": 677
+  },
+  "app/Providers/AppServiceProvider.php": {
+    "sha256": "caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7",
+    "bytes": 361
+  },
+  "app/Notifications/ResetPasswordId.php": {
+    "sha256": "9c10637aa8a9a34e5c502adf4cfc039f8604526d97a5965ec12184d79bc806b3",
+    "bytes": 1000
+  },
+  "app/Models/User.php": {
+    "sha256": "85917858fb035d87ec9773b82d8f3067814a36727472bec8f76f57e6bb3c461a",
+    "bytes": 2380
+  },
+  "app/Models/RiwayatPinjam.php": {
+    "sha256": "bfce781f400e6994180e2443079ba72f3f54e9301aeb22572ab715748049c897",
+    "bytes": 3040
+  },
+  "app/Models/Arsip.php": {
+    "sha256": "405cdcb507060fbb8ebd4d1e1998abbcc4d24bf2a37bdc440faa4bccac11875e",
+    "bytes": 1360
+  },
+  "app/Http/Controllers/OcrController.php": {
+    "sha256": "e3fc12f7ed810e3d780ffe121afb528d87f19abb041bc374cfd7aafaccfd03c5",
+    "bytes": 934
+  },
+  "app/Http/Controllers/ProfilController.php": {
+    "sha256": "31312fab2f15b1a57461f814abf84b605e4f0c7272b4bd1e635790836fbfd434",
+    "bytes": 4880
+  },
+  "app/Http/Controllers/DashboardController.php": {
+    "sha256": "612c32689065a51d169302b0d03186d3a157c70064d301f53d8c401a9e42b84c",
+    "bytes": 19512
+  },
+  "app/Http/Controllers/Controller.php": {
+    "sha256": "25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1",
+    "bytes": 77
+  },
+  "app/Http/Controllers/AuthController.php": {
+    "sha256": "5fc86ff2e8e8691a2e7c5801aeba29c274ae60dbd0378b73cc23f1d457f3d4fa",
+    "bytes": 6367
+  },
+  "app/Http/Controllers/ChatbotController.php": {
+    "sha256": "0e51185f691a220acaaf9863f98ee9ba0b163e05ab911753d7400173c74bfab4",
+    "bytes": 6428
+  },
+  "app/Console/Commands/ImportPbt.php": {
+    "sha256": "5d4f4cf004e8f1298f51ec80eff78804dfcb5799719fe65668255c8a0c904263",
+    "bytes": 2347
+  },
+  "bootstrap/providers.php": {
+    "sha256": "f720e185207a343d4c19fc99dbb317a4187efbcd7d38a303a695bbdd77ffb943",
+    "bytes": 89
+  },
+  "bootstrap/app.php": {
+    "sha256": "02a8654e74028c7768574f80f9118d0a0464c7603e7c6304e077b032c1a92065",
+    "bytes": 525
+  },
+  "config/services.php": {
+    "sha256": "56422120e65c6a77f3577bd785a73ae362fa358f465169be0abbf309663e55ee",
+    "bytes": 1169
+  },
+  "config/session.php": {
+    "sha256": "f2e75e189021597e29940c0859c00c3088ec591e403768fff5143c5687a80f59",
+    "bytes": 7848
+  },
+  "config/queue.php": {
+    "sha256": "6101774da7c8b79af46d0028f2b8b31a484c3f7eda10b76e5b27b6093ad364a4",
+    "bytes": 4199
+  },
+  "config/mail.php": {
+    "sha256": "c43ff49a31c5f32ce21eb7159f2a4b3cd2f4074eaed5838d265646dbfedd3474",
+    "bytes": 3631
+  },
+  "config/logging.php": {
+    "sha256": "299ec1ba5b5a803c8e20f666ae7628e442e856cc2ff7ac9e2adb17b97e8ad63b",
+    "bytes": 4340
+  },
+  "config/filesystems.php": {
+    "sha256": "ba7060d7a23e490c3ce830656f6d24ad3ccf5b868e3293f2a12e411959dc5635",
+    "bytes": 2532
+  },
+  "config/database.php": {
+    "sha256": "06759b7b36b8641e9025fe03dd728970c4cb02d5b58ff709cbb0649987b4bfc2",
+    "bytes": 6982
+  },
+  "config/cache.php": {
+    "sha256": "b8bcf382283330b94c0a602ff06452de819041ea709e28eea5065d51d1d7d085",
+    "bytes": 3683
+  },
+  "config/auth.php": {
+    "sha256": "c7e204e9785c9f596d66fb884b493f658f2327f157646bdb4088efd6b3a7773f",
+    "bytes": 4040
+  },
+  "config/app.php": {
+    "sha256": "7967e4f5675328bfc7059dfa76c5a0f11f980ca9b5e80cb0a582c525767d7f50",
+    "bytes": 4281
+  },
+  "database/migrations/2026_10_25_000001_add_user_id_to_pinjam_tables.php": {
+    "sha256": "4556f037cb4e3c1e0440c33cc376dceb517f9d439fe7eeff8ef93ed1d31cabe0",
+    "bytes": 2337
+  },
+  "database/migrations/2026_10_19_000004_add_profil_to_users_table.php": {
+    "sha256": "23636ba5d49a4d9bad6cfca89dc001f31e68efb2addb54ab51881975025226e7",
+    "bytes": 1057
+  },
+  "database/migrations/2026_10_19_000003_add_email_to_users_table.php": {
+    "sha256": "be897471ed5461e0e4086f0d2dc5585d4d75303badc37751fe9a5567bc15eaa9",
+    "bytes": 1015
+  },
+  "database/migrations/2026_10_19_000002_add_no_hp_to_users_table.php": {
+    "sha256": "f05bbaf030ba6598b91572cc327b98b74eb034af0743baa818623fb42c2f094a",
+    "bytes": 523
+  },
+  "database/migrations/2026_10_19_000001_create_riwayat_pinjams_table.php": {
+    "sha256": "b6cffab60bbbb1fae5372c6b660c3fe60b881b3bdf0ebebd6b2d5f9c2a010087",
+    "bytes": 2544
+  },
+  "database/migrations/2026_06_04_082359_add_detail_pinjam_to_arsips_table.php": {
+    "sha256": "81605963f7924d4622ced90edc4f5313fa92a885b0dacec7027999bd99edffac",
+    "bytes": 789
+  },
+  "database/migrations/2026_06_04_064708_add_peminjaman_to_arsips_table.php": {
+    "sha256": "2ca7ad0e1f3d5648d1ee864e252d2b28cd8fc340cd41a0367431447fb2b9fd2b",
+    "bytes": 621
+  },
+  "database/migrations/2026_06_03_042628_create_arsips_table.php": {
+    "sha256": "f081940fd0f3b19307409e8ac34a52e3d1e78cf363d43460720bb5f4083ec7e2",
+    "bytes": 856
+  },
+  "database/migrations/0001_01_01_000002_create_jobs_table.php": {
+    "sha256": "7c9c712adf4091c87bf2612f4d0dccdfa1df4501553e4ac068b83d7bd5462fa5",
+    "bytes": 1812
+  },
+  "database/migrations/0001_01_01_000001_create_cache_table.php": {
+    "sha256": "2ca8398390ecef8eaf72aeac7fefce67f7de631b6f2ec7b7081c8db8953215dc",
+    "bytes": 867
+  },
+  "database/migrations/0001_01_01_000000_create_users_table.php": {
+    "sha256": "573bed2e1d31899ad044e46c4b453668fc4bec18de9077ba39d45f5117099b2c",
+    "bytes": 1453
+  },
+  "database/migrations/2026_11_20_120000_create_document_readings_table.php": {
+    "sha256": "34689b355fc718ecdfe13adc1d0034f8b6b01ac11624ea86687f65c97a6331d3",
+    "bytes": 679
+  },
+  "database/factories/UserFactory.php": {
+    "sha256": "50bdc543f1b09d1a57260be55ad0e1a68aee4b34f63e1109dc94d9bcd3080526",
+    "bytes": 1044
+  },
+  "resources/views/welcome.blade.php": {
+    "sha256": "e50e41602994840b788471625fec54a4db6138ec971be05cfdfba40daf906c22",
+    "bytes": 82568
+  },
+  "resources/js/bootstrap.js": {
+    "sha256": "6fd9fc82e68fa915a882f4e227b9faacbe7bfd66cb953c628840e83bda6b72f4",
+    "bytes": 127
+  },
+  "resources/js/app.js": {
+    "sha256": "cf6dab196c721f6911ff99cc4f910897f978599a2d289971a316a5fc33091f94",
+    "bytes": 22
+  },
+  "resources/css/app.css": {
+    "sha256": "9f49ed837fdc773b89a294d1e86dc68828ef2f774d7e797ba5f89c2a08c84760",
+    "bytes": 390
+  },
+  "resources/views/profil/index.blade.php": {
+    "sha256": "4eb4953acfaa1d1b0fbf1dcf2530831a6d697f5df42a7aebafaf174615adee9c",
+    "bytes": 11722
+  },
+  "resources/views/pegawai/riwayat.blade.php": {
+    "sha256": "68b41ab50757d9192abed736cbbf8f9420b6dd12a9beb18ced279928b0290ef0",
+    "bytes": 5046
+  },
+  "resources/views/pegawai/riwayat-saya.blade.php": {
+    "sha256": "95f4237dfb5fba04f9cd4aba645ddabd8965dac50bb5fb6f1c4b15dea1897ae3",
+    "bytes": 4471
+  },
+  "resources/views/pegawai/pengajuan.blade.php": {
+    "sha256": "981e49e4111a1067150f691ebd612af49bd20a7bef584b958d7738124449fa69",
+    "bytes": 3665
+  },
+  "resources/views/pegawai/dashboard.blade.php": {
+    "sha256": "b6d34c870a195d2194c0ffbb5f3aaf2453039e0e3b64d571e54e6d68605f6907",
+    "bytes": 13478
+  },
+  "resources/views/partials/password-rules.blade.php": {
+    "sha256": "f397f274c6f2722f635c65a45ff77abdf6b7be14c9b953382a1b0d7a5ba3ff1a",
+    "bytes": 2035
+  },
+  "resources/views/partials/nav-pegawai.blade.php": {
+    "sha256": "8524e32faa66bdd696946c708d10f9102bb1d64c75cbe97050c603e797311e7b",
+    "bytes": 1094
+  },
+  "resources/views/partials/modal-upload.blade.php": {
+    "sha256": "32c75e4d761fadc752910fd4191dd52ad0f0b318ac9031da9cf99938790588f5",
+    "bytes": 3080
+  },
+  "resources/views/partials/modal-edit-pbt.blade.php": {
+    "sha256": "efe4e50b1e56b9e0dd379b734554afcec1ab109c9023b0ec390357363937b70a",
+    "bytes": 4317
+  },
+  "resources/views/partials/kontur.blade.php": {
+    "sha256": "2971e4e02b16c742457d37abc6ee04d7517db0f22e63caa23bbba7b7efc90b3d",
+    "bytes": 71142
+  },
+  "resources/views/partials/smart-pbt.blade.php": {
+    "sha256": "56add9655de7b957060a4581d8ba7a88de08a8251739adee69501fe043f7de3e",
+    "bytes": 5038
+  },
+  "resources/views/partials/tanggal-dmy.blade.php": {
+    "sha256": "d9e179bf2642f4cf2b91459a0560318c2973e11676eb1a19404f415c3d159337",
+    "bytes": 1003
+  },
+  "resources/views/layouts/auth.blade.php": {
+    "sha256": "3fdfa04b4439f7dcb4a147c6daea46817f18bc02712d2c385e04b2e3c3506afd",
+    "bytes": 3025
+  },
+  "resources/views/layouts/app.blade.php": {
+    "sha256": "4d536918a858ac4f00b8eeb36b4ea03c78cb291a246bdb3216c3a195b71de5c9",
+    "bytes": 4423
+  },
+  "resources/views/auth/reset.blade.php": {
+    "sha256": "8c99dd26062538830719b23c4fc1babf6bac2144a53a763748478b6d3cff8ab8",
+    "bytes": 2197
+  },
+  "resources/views/auth/register.blade.php": {
+    "sha256": "f5e94aa6aa6a65888a58f5a4c8a70c0d777a4f7d93802732a41aafc48541f119",
+    "bytes": 4674
+  },
+  "resources/views/auth/login.blade.php": {
+    "sha256": "471e29299c6d7cc341dbfc808c8031b9da8558b70ea084bdf175904b46f3378d",
+    "bytes": 2019
+  },
+  "resources/views/auth/forgot.blade.php": {
+    "sha256": "5a00e83470b0fa7c0f575e5177e6ec4ee586181a28010d2706d1846874512a95",
+    "bytes": 1350
+  },
+  "resources/views/admin/dashboard.blade.php": {
+    "sha256": "3554083bb1f46bdfe428715ad393a97dc6191ba268d9d82951a735cbb523a47d",
+    "bytes": 13950
+  },
+  "routes/web.php": {
+    "sha256": "8e5a9357d6ee00e7c3f77645e1a3c43b81e6ccedfa35fd01756d58c05a871d83",
+    "bytes": 4332
+  },
+  "routes/console.php": {
+    "sha256": "9adccc33e7dd400683e434774077c7fdb2f299c5712cedf16a43fdf56f2850fa",
+    "bytes": 210
+  },
+  "public/robots.txt": {
+    "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+    "bytes": 24
+  },
+  "public/logo.png": {
+    "sha256": "91e08e45d04db9889b04506943300f0e48f72290ca90ee56ee13de0dde44a0a2",
+    "bytes": 161534
+  },
+  "public/index.php": {
+    "sha256": "eba77cba39695b6bd091fe5211d481f7ebb2ce2d8d26230b5a609465d0a4aff9",
+    "bytes": 543
+  },
+  "public/favicon.ico": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "public/.htaccess": {
+    "sha256": "b7e379c77639fd56144947dbae84c84eb466d9c686ea81f2f013ae85421da923",
+    "bytes": 740
+  },
+  "public/img/kontur.svg": {
+    "sha256": "fd5d91f14db2efc60cb81cd2fc4a08c7f3d0eac8bfad1d833b1e17e410f391e5",
+    "bytes": 70283
+  },
+  "public/foto-profil/user-8-PyhR7dB3jJ.jpg": {
+    "sha256": "394b9891918da6575bd3b8ce376c74988a2c9fe873ff81b52dc9d3cb5e11766c",
+    "bytes": 46170
+  },
+  "public/foto-profil/user-11-PRHLvbYWY1.webp": {
+    "sha256": "ed6a0141fa8babe822c933bf626eb9f6ba30b6e3e03821fb090c9ef02acd2ced",
+    "bytes": 151982
+  },
+  "public/foto-profil/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "public/css/profil.css": {
+    "sha256": "ba03f700dd42171b4eb2ecd66869184c83403befad1115e5b456b3036fdb33de",
+    "bytes": 2052
+  },
+  "public/css/arsip.css": {
+    "sha256": "5c58914c583b182f1b752f18e8dad6f4b917abf99e9c9d894953e2afa850f754",
+    "bytes": 16319
+  },
+  "tests/TestCase.php": {
+    "sha256": "c7c209f5579c42647c1f7b2a79ac828e8b54ac62a98442045a6e94fa2c0d0ebc",
+    "bytes": 142
+  },
+  "tests/Unit/ExampleTest.php": {
+    "sha256": "ffacae5c1a2a44c809420af5b3b404910da1b12167d58764dac6d10b8ba8cfaf",
+    "bytes": 243
+  },
+  "tests/Feature/SmartPbtTest.php": {
+    "sha256": "93c3d668dbda26cd315955039f083ae017b27e32fa9a6ab45e79cd068ca00c88",
+    "bytes": 2065
+  },
+  "tests/Feature/ExampleTest.php": {
+    "sha256": "26da4181ac29f771156e4c689bbd70c180ec4983e923ce8c40921484a1269141",
+    "bytes": 358
+  },
+  "tests/Feature/PbtLiteralTest.php": {
+    "sha256": "6a05504487a2f23a7907e0fb5b697a153e508b4202bf596cb33def7fc4ca9127",
+    "bytes": 1748
+  },
+  "tests/Feature/DocumentReadingTest.php": {
+    "sha256": "b71309095ebb1290eaf9d690cf9cb3d1f1c39b9dedc9831ceacbcc5a0bc3b9da",
+    "bytes": 3421
+  },
+  "tests/Browser/test-chat-links.cjs": {
+    "sha256": "4255a051467b929e456679c5458fb086c3173496e80ff1872d0820a60fd236af",
+    "bytes": 1455
+  },
+  "artisan": {
+    "sha256": "f91a517c0c5d3a904c3f390933964a5e08ec1fc68146882730daac4aca4ffcec",
+    "bytes": 425
+  },
+  "composer.json": {
+    "sha256": "9023ea01b48d81e3debff88db0638f1d022aef0ac8ee4be03576cac48bb5215c",
+    "bytes": 2849
+  },
+  "composer.lock": {
+    "sha256": "a69b4bb8b37b230b294da7bac10ee33993b0a6ada8535a793e2a05ad31da5b0b",
+    "bytes": 310706
+  },
+  "package.json": {
+    "sha256": "e1bf666b49a401c06ede562b32fc741b8e8dc45cca0a67de136edfbd51335f33",
+    "bytes": 414
+  },
+  "vite.config.js": {
+    "sha256": "b981a284135bcb7da21ea5e1aaa2dc31c8daeef92d9b4e5c79538bdb8dfaf6f0",
+    "bytes": 436
+  },
+  "phpunit.xml": {
+    "sha256": "493369cfb7feea104da4bec214c2cc6526ca2f1b9d937c50a2961fc59cb61aaf",
+    "bytes": 1322
+  },
+  ".env.example": {
+    "sha256": "b1e384f07a1ec433e66abd0f54fdbe2de1382e3783fabb3c06a8ea3b34fc4d19",
+    "bytes": 1432
+  },
+  ".env": {
+    "sha256": "18315034d65ab3513052bfeaa754fe4b23aec289bc4b98df36e6678f2d437937",
+    "bytes": 1519
+  },
+  "database/current.sql": {
+    "sha256": "ec08301027c8cbe28c61a156d452c64436828d847d5431e3d1a0d99058f1a626",
+    "bytes": 414123
+  },
+  "CARA-PAKAI.md": {
+    "sha256": "0f4d3b320132c2370e1a9c5457d8b665eca29ec8206b0b27b13016ad61d884f2",
+    "bytes": 5222
+  },
+  "bootstrap/cache/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "storage/app/public/arsip/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "storage/framework/cache/data/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "storage/framework/sessions/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "storage/framework/views/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "storage/logs/.gitignore": {
+    "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "bytes": 14
+  },
+  "database/recovery-quarantine.json": {
+    "sha256": "dacd7c73c581154b476c6309c0ea168d67bdbb9b353acdf43943c8c648fe5180",
+    "bytes": 55728
+  }
+}

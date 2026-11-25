@@ -1,0 +1,122 @@
+BACA DULU: ARSIP BPN UNTUK DZAKY
+
+1. EKSTRAK DULU
+Klik kanan ZIP > Extract All / Ekstrak Semua. Jangan menjalankan aplikasi
+dari dalam ZIP. Buka folder arsip-BPN hasil ekstrak (ada file artisan).
+Simpan di folder milik sendiri yang bisa ditulis. Ini bukan instalasi sekali klik.
+
+2. PILIH: INSTALASI BARU ATAU FOLDER LAMA?
+- Baru: gunakan folder baru dan database MySQL kosong khusus aplikasi ini.
+  Ikuti bagian 3 dan 4.
+- Sudah punya aplikasi/data: BERHENTI sebelum menimpa apa pun. Cadangkan
+  seluruh folder, .env, storage, public/storage, dan ekspor database lama.
+  Jangan menimpa .env/storage/database lama dengan isi paket. Jangan impor
+  current.sql ke database lama dan jangan mengganti APP_KEY lama.
+  Minta pengelola menggabungkan pembaruan dan memeriksa migrasi dahulu.
+  Setelah pengaturan lama dipastikan benar, gunakan bagian 5 untuk membuka.
+
+3. SIAPKAN PROGRAM (WINDOWS)
+- PHP 8.2 atau lebih baru yang kompatibel dengan dependensi Composer,
+  Composer, serta MySQL/MariaDB. XAMPP dapat menyediakan PHP dan database;
+  pastikan versi PHP sesuai dan layanan database sudah berjalan.
+- Buka folder arsip-BPN di File Explorer. Klik bilah alamat, ketik cmd,
+  lalu Enter. Semua perintah di bawah dijalankan di jendela ini.
+- Periksa: php -v dan composer --version. Jika tidak dikenali, pasang atau
+  atur PATH dahulu, lalu buka terminal baru. Composer memerlukan internet.
+- Aktifkan ekstensi PHP yang diminta Composer, termasuk pdo_mysql untuk
+  MySQL. Jangan melewati pemeriksaan persyaratan PHP.
+
+4. INSTALASI BARU SAJA (URUT DARI ATAS)
+a. Jalankan:
+   composer install
+   composer check-platform-reqs
+
+b. Melalui phpMyAdmin atau aplikasi pengelola database, buat database kosong
+   bernama arsip_bpn. Jika nama itu sudah dipakai, buat nama baru yang unik.
+   Pilih database BARU tersebut, lalu menu Import > pilih database/current.sql
+   dari folder hasil ekstrak. Tunggu sampai impor selesai. Snapshot ini berisi
+   data serah-terima; jangan impor ke database berisi data yang ingin disimpan.
+
+c. Buka file .env bawaan paket dengan editor teks. Jangan menggantinya dengan
+   .env.example (contoh tersebut memakai SQLite). Sesuaikan DB_CONNECTION=mysql,
+   DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME, dan DB_PASSWORD dengan MySQL
+   milikmu. Bawaan host 127.0.0.1, port 3306, nama database arsip_bpn.
+   Pakai nama database yang benar-benar dibuat pada langkah b. Minta pengelola
+   memberikan akun database yang sah; panduan ini tidak menyertakan sandi.
+   Simpan sebagai .env, bukan .env.txt. Jangan bagikan file ini.
+
+d. APP_KEY dalam paket kosong. HANYA untuk instalasi baru ini, jalankan:
+   php artisan key:generate
+   php artisan config:clear
+   php artisan migrate
+   Migrasi menambahkan tabel yang belum ada, termasuk hasil baca dokumen.
+   Pastikan koneksi mengarah ke database baru tadi sebelum menjalankannya.
+   Jika muncul kesalahan, berhenti dan minta bantuan; jangan reset database.
+
+e. Jalankan:
+   php artisan storage:link
+   php artisan optimize:clear
+   Jika muncul pesan link sudah ada, jangan hapus folder itu;
+   lanjutkan dan periksa apakah berkas bisa dibuka.
+   Simpan tools/ beserta seluruh isinya, termasuk tools/cacert.pem.
+
+5. MEMBUKA DAN MENUTUP APLIKASI
+Pastikan MySQL menyala. Dari terminal di folder arsip-BPN, jalankan:
+   php artisan serve --host=127.0.0.1 --port=8000
+Buka browser ke http://127.0.0.1:8000. Biarkan terminal tetap terbuka.
+Gunakan akun aplikasi yang diberikan pengelola (berbeda dari akun MySQL).
+Jika belum memiliki akun, minta pengelola; jangan menebak email atau sandi.
+
+Selesai memakai: kembali ke terminal server, tekan Ctrl+C hingga prompt
+kembali, lalu tutup tab/browser. Menutup browser saja tidak menghentikan server.
+Untuk pemakaian berikutnya cukup nyalakan MySQL dan ulangi bagian 5.
+Tidak perlu impor SQL, membuat key, atau migrasi setiap membuka aplikasi.
+
+JANGAN gunakan composer run setup atau composer run dev untuk pemakaian biasa.
+setup dapat membuat key dan menjalankan migrasi/build; dev menjalankan beberapa
+proses sekaligus. Panduan ini hanya memakai satu server di terminal depan.
+Tidak ada BAT baru atau proses latar tambahan yang perlu dijalankan.
+
+6. AI 9ROUTER DAN OCR (PAKET PRIVAT BERIZIN)
+Credential API 9Router milik Leo sudah ada hanya di backend .env, sesuai izin
+khusus untuk ZIP privat ini; bukan izin untuk paket lain. Jangan publikasikan
+ZIP/key/.env, unggah ke Git, atau taruh key di JavaScript/frontend.
+.env.example tetap tanpa credential. Simpan tools/ beserta seluruh isinya.
+Nama OMNIROUTE_* adalah nama konfigurasi lama adapter; paket ini memakai
+9Router, BUKAN OmniRoute: https://9router.seikouverse.com/v1
+Model: cx/gpt-6-luna. DOCUMENT_OCR_ENGINE=auto sudah aktif setelah uji gambar.
+Chat AI dan OCR visual perlu internet serta gateway Leo/provider tersedia.
+Tidak perlu Tailscale. Kuota habis, key dicabut, atau gangguan provider/jaringan
+bisa membuat AI gagal; ini bukan jaminan layanan gratis atau permanen.
+Mode auto dapat mengirim gambar/halaman scan ke 9Router/provider saat diminta
+membaca dokumen. Pastikan berwenang mengirim dokumen itu. Untuk OCR lokal,
+atur DOCUMENT_OCR_ENGINE=local lalu php artisan optimize:clear.
+OCR lokal memakai tools/tesseract dan tools/ghostscript; chat tetap perlu internet.
+Di Asisten PBT, gunakan permintaan jelas: baca dokumen arsip <ID>.
+Ganti <ID> dengan ID yang benar. Scan dibatasi 10 halaman per dokumen.
+Cocokkan hasil OCR dengan asli, terutama nomor/tulisan tangan. Hasil lama tidak
+otomatis dibaca ulang. Lihat CARA-PAKAI.md untuk konfigurasi, privasi dan lisensi.
+Source/SQL/arsip tidak diubah; MANIFEST.json memperbarui hash entri terkait.
+
+7. KALAU ADA KENDALA
+- Could not open input file: artisan: terminal belum berada di folder arsip-BPN.
+- vendor/autoload.php tidak ada: jalankan composer install hingga berhasil.
+- Driver/ekstensi PHP hilang: lihat php --ini, aktifkan ekstensi yang diminta
+  pada konfigurasi PHP CLI tersebut, lalu ulangi pemeriksaan Composer.
+- SQLSTATE / koneksi ditolak: periksa layanan MySQL dan DB_* di .env,
+  lalu php artisan config:clear. Jangan mengimpor ulang ke database lama.
+- No application encryption key: bagian 4d hanya untuk instalasi baru;
+  pada instalasi lama, pulihkan .env dari cadangan, jangan membuat key baru.
+- Port 8000 terpakai: hentikan hanya server milikmu dengan Ctrl+C, atau gunakan
+  php artisan serve --host=127.0.0.1 --port=8001
+  lalu buka http://127.0.0.1:8001.
+- File arsip tidak ditemukan: cocokkan database/FILE-MANIFEST.json. Sebagian
+  rujukan lama memang tidak memiliki berkas pada sumber serah-terima.
+- OCR gagal: periksa tools/ tetap lengkap, izin tulis storage/ dan folder
+  sementara Windows, kualitas scan, serta batas 10 halaman.
+- Vite manifest tidak ditemukan: minta pengelola memeriksa halaman yang dipakai.
+  Paket tidak membawa public/build. Jika build memang diperlukan, siapkan
+  Node.js yang kompatibel dengan Vite 7 lalu npm install dan npm run build;
+  tidak perlu menjalankan watcher npm run dev untuk penggunaan biasa.
+- Galat lain: simpan pesan galat dan minta bantuan pengelola. Jangan mengirim
+  .env, key, sandi, atau isi dokumen pribadi melalui chat publik.

@@ -1,0 +1,314 @@
+[
+    {
+        "archive_id": 963,
+        "evidence_json": "{\"archive_id\":963,\"observed_metadata\":{\"id\":963,\"nomor\":\"2013\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Marelan\",\"kelurahan\":\"Rengas Pulau\",\"nama_file\":\"drive_1B4cmzdXCmbhc_nXUx3TmfrIo7n2_v4he.pdf\",\"sha256\":\"913ba106f437cb8cd7498be31dd0c058ac7ebbd16f63a7c5d41c93c7023a79ef\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1B4cmzdXCmbhc_nXUx3TmfrIo7n2_v4he.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 964,
+        "evidence_json": "{\"archive_id\":964,\"observed_metadata\":{\"id\":964,\"nomor\":\"2016\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Denai\",\"kelurahan\":\"Tegal Sari Mandala III\",\"nama_file\":\"drive_1WKHXZ9ngHrJNEzy-H1dJvQBH6ZRYeGR7.pdf\",\"sha256\":\"58e272d5f31f3801971149a58a898bf2d44298c12513a41280e3bc6536e5f131\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1WKHXZ9ngHrJNEzy-H1dJvQBH6ZRYeGR7.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 965,
+        "evidence_json": "{\"archive_id\":965,\"observed_metadata\":{\"id\":965,\"nomor\":\"2922\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Denai\",\"kelurahan\":\"Tegal Sari Mandala I\",\"nama_file\":\"drive_19ZvWJacWcG2g3Y9erifI5neEC4FW5YNJ.pdf\",\"sha256\":\"95f675a2cbcfc99693b28ac0e5fdb2fffb368b0b6326b712611b95ca7d072c0d\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_19ZvWJacWcG2g3Y9erifI5neEC4FW5YNJ.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 966,
+        "evidence_json": "{\"archive_id\":966,\"observed_metadata\":{\"id\":966,\"nomor\":\"2023\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Gedung Johor\",\"nama_file\":\"drive_1VNf5m60B1Ik_dxSNMoNtlSHldtBvNWcH.pdf\",\"sha256\":\"5e835932a5b2a1f5583b1912cafd527f96580d1857596252250cb71fcd113a57\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1VNf5m60B1Ik_dxSNMoNtlSHldtBvNWcH.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 967,
+        "evidence_json": "{\"archive_id\":967,\"observed_metadata\":{\"id\":967,\"nomor\":\"2928\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Helvetia\",\"kelurahan\":\"Helvetia Timur\",\"nama_file\":\"drive_1vCfJf6KYgDtqgWVwZQExImBjT5RI0uNw.pdf\",\"sha256\":\"90460b32a0aa90fcdb8c239067038d29d53660414eddd1f996e8f1b843f4d41e\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1vCfJf6KYgDtqgWVwZQExImBjT5RI0uNw.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 968,
+        "evidence_json": "{\"archive_id\":968,\"observed_metadata\":{\"id\":968,\"nomor\":\"2929\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Sunggal\",\"kelurahan\":\"Lalang\",\"nama_file\":\"drive_1UK1BhKS6ykHXOSQWvfw1-Bqgdw9Zpc5H.pdf\",\"sha256\":\"285fd47fed8fbfa3b9b8d0fd23a78494e32665ae6d938d33835b4fb018f01d44\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1UK1BhKS6ykHXOSQWvfw1-Bqgdw9Zpc5H.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 969,
+        "evidence_json": "{\"archive_id\":969,\"observed_metadata\":{\"id\":969,\"nomor\":\"2932\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Marelan\",\"kelurahan\":\"Tanah Enam Ratus\",\"nama_file\":\"drive_1QcoIP_y54P4h5ivAqqY435L99OAq24mx.pdf\",\"sha256\":\"1e8ffa7cf127c08a631cd08567bf5ebc577ed709a4138efe81465274efe68aaf\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1QcoIP_y54P4h5ivAqqY435L99OAq24mx.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 970,
+        "evidence_json": "{\"archive_id\":970,\"observed_metadata\":{\"id\":970,\"nomor\":\"2934\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Tuntungan\",\"kelurahan\":\"Ladang Bambu\",\"nama_file\":\"drive_1hdzEbTY0mJtMgBI6JhbwjkJ3ERsnIzE6.pdf\",\"sha256\":\"ea2b2176afa56a4a5e9734f070fe7000fb916cbafb47574fc1986d8d05345f72\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1hdzEbTY0mJtMgBI6JhbwjkJ3ERsnIzE6.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 971,
+        "evidence_json": "{\"archive_id\":971,\"observed_metadata\":{\"id\":971,\"nomor\":\"2994\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Denai\",\"kelurahan\":\"Medan Tenggara\",\"nama_file\":\"drive_1ai-f_tkqZzQBTaCVW4qQlTjhLdrfXPIO.pdf\",\"sha256\":\"21ba0b02f7c6438f344b3064979d068fd471d4c4c3a6ad1fb68eba184c29fa57\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1ai-f_tkqZzQBTaCVW4qQlTjhLdrfXPIO.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 972,
+        "evidence_json": "{\"archive_id\":972,\"observed_metadata\":{\"id\":972,\"nomor\":\"2956\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Deli\",\"kelurahan\":\"Titi Papan\",\"nama_file\":\"drive_195RLucAPqgdNRMZPjC-xwd7ffVsSjg-_.pdf\",\"sha256\":\"1904e95f38e14352136b53d28fdf6c9da4e5daf9b0182e1979180a56132fa2cc\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_195RLucAPqgdNRMZPjC-xwd7ffVsSjg-_.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 973,
+        "evidence_json": "{\"archive_id\":973,\"observed_metadata\":{\"id\":973,\"nomor\":\"03\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN HELVETIA\",\"kelurahan\":\"HELVETIA TIMUR\",\"nama_file\":\"drive_1ibf6Umn-NSl96Uh1duS7ubfg8cYpaJEF.pdf\",\"sha256\":\"0fc61ee2c1378a6cbf75d8095cff74f715c9352f52c46e4c83761b6ca9945851\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1ibf6Umn-NSl96Uh1duS7ubfg8cYpaJEF.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 974,
+        "evidence_json": "{\"archive_id\":974,\"observed_metadata\":{\"id\":974,\"nomor\":\"2964\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Petisah\",\"kelurahan\":\"Sekip\",\"nama_file\":\"drive_1nFSZ_2Dx4t_ptMJLTbbhuq-JuaUp36E2.pdf\",\"sha256\":\"4a1620e6f649c76d4fa1b40f05b60578fa001dbf9f0d6a66afc98e22d36d9658\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1nFSZ_2Dx4t_ptMJLTbbhuq-JuaUp36E2.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 975,
+        "evidence_json": "{\"archive_id\":975,\"observed_metadata\":{\"id\":975,\"nomor\":\"2965\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Selayang\",\"kelurahan\":\"Padang Bulan Selayang\",\"nama_file\":\"drive_19GKIcAESB_x0q3nvfYN3U1VXSjquLCmh.pdf\",\"sha256\":\"b634dbd7f7de45cd67013fa6178bed709ddf4046c68ebf96e60a31ff979a4ab4\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_19GKIcAESB_x0q3nvfYN3U1VXSjquLCmh.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 976,
+        "evidence_json": "{\"archive_id\":976,\"observed_metadata\":{\"id\":976,\"nomor\":\"2960\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN\",\"kelurahan\":\"PUSAT PASAR\",\"nama_file\":\"drive_1bawqMFx28DGgtg69rsiJh0W5-KwsRYO3.pdf\",\"sha256\":\"10efa75cb5336f70117d11bc881e1c9db9fcc84eb60e737e3afe09bcf6ce4096\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1bawqMFx28DGgtg69rsiJh0W5-KwsRYO3.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 977,
+        "evidence_json": "{\"archive_id\":977,\"observed_metadata\":{\"id\":977,\"nomor\":\"2973\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Baru\",\"kelurahan\":\"Babura\",\"nama_file\":\"drive_13v2Ps3OisqYp2E8WLTwJKdGJe2zCmNsa.pdf\",\"sha256\":\"d2f55e48968d9913ca1757042043de55dbffcb815ef9c0a0adace64d1b9d3499\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_13v2Ps3OisqYp2E8WLTwJKdGJe2zCmNsa.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 978,
+        "evidence_json": "{\"archive_id\":978,\"observed_metadata\":{\"id\":978,\"nomor\":\"2076\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Timur\",\"kelurahan\":\"Gang Buntu\",\"nama_file\":\"drive_1vW4vWz7no_nKZInmgcvXsWA2Q4s8cM30.pdf\",\"sha256\":\"f0f8bd822b0929cc70fa57bfe14caa12c86cefe0d5b6728bddc018852ccc979a\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1vW4vWz7no_nKZInmgcvXsWA2Q4s8cM30.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 979,
+        "evidence_json": "{\"archive_id\":979,\"observed_metadata\":{\"id\":979,\"nomor\":\"2980\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TEMBUNG\",\"kelurahan\":\"BANTAN TIMUR\",\"nama_file\":\"drive_1FU0Sj3BGAKbgvPNd0p54ZVrX1qfAcUo2.pdf\",\"sha256\":\"558744d665934f94ee49da9957153b5db9a35b1d5a129eb98dc1933f0b796da3\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1FU0Sj3BGAKbgvPNd0p54ZVrX1qfAcUo2.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 980,
+        "evidence_json": "{\"archive_id\":980,\"observed_metadata\":{\"id\":980,\"nomor\":\"2984\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Gedung Johor\",\"nama_file\":\"drive_1_uxu9KQ-OVyHApTFnAhcyPAscOmvlVG0.pdf\",\"sha256\":\"057904b5f407e309ac32957c16197a7bd1185b8d92694352567d7a14709f68ae\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1_uxu9KQ-OVyHApTFnAhcyPAscOmvlVG0.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 981,
+        "evidence_json": "{\"archive_id\":981,\"observed_metadata\":{\"id\":981,\"nomor\":\"2095\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SUNGGAL\",\"kelurahan\":\"SUNGGAL\",\"nama_file\":\"drive_1s1p1J69kpnLK161FPgv2ioCy4ZnQbdsu.pdf\",\"sha256\":\"ad3549da3d94bd99c569dc5e21bbe5ca71b06e3cb12a452a07fb5919759fdfbf\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1s1p1J69kpnLK161FPgv2ioCy4ZnQbdsu.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 982,
+        "evidence_json": "{\"archive_id\":982,\"observed_metadata\":{\"id\":982,\"nomor\":\"2007\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TEMBUNG\",\"kelurahan\":\"TEMBUNG\",\"nama_file\":\"drive_1AHCvXR8-X1IDKfv1TA8Md8KSAtqrNBC7.pdf\",\"sha256\":\"5853faa547017984b465ff3f6c8da3f75ce0cedf8cc65fa4cb536f693c221c9c\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1AHCvXR8-X1IDKfv1TA8Md8KSAtqrNBC7.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 983,
+        "evidence_json": "{\"archive_id\":983,\"observed_metadata\":{\"id\":983,\"nomor\":\"2009\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TEMBUNG\",\"kelurahan\":\"TEMBUNG\",\"nama_file\":\"drive_1myu0HCnRDxT6N1KtdmzByWw8W7VyeRm-.pdf\",\"sha256\":\"a225a329fd5cadaaf182bcacf834a9563777d83ccacc9c5d96b80990ffea73aa\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1myu0HCnRDxT6N1KtdmzByWw8W7VyeRm-.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 984,
+        "evidence_json": "{\"archive_id\":984,\"observed_metadata\":{\"id\":984,\"nomor\":\"3001\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Marelan\",\"kelurahan\":\"Terjun\",\"nama_file\":\"drive_1OMvqms2ao7ZlwUKkkJElfMDXXbm6kCQO.pdf\",\"sha256\":\"f70df805381df43c4b2c8f19feba2afe2ec965e0272702cc346d7db67b5e0fab\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1OMvqms2ao7ZlwUKkkJElfMDXXbm6kCQO.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 985,
+        "evidence_json": "{\"archive_id\":985,\"observed_metadata\":{\"id\":985,\"nomor\":\"3001\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN PETISAH\",\"kelurahan\":\"SEI PUTIH TIMUR I\",\"nama_file\":\"drive_19gLdeTipTm4oeKmbtgHgm_JNpjT6dJTF.pdf\",\"sha256\":\"c33fcb1fc09e68143f7c14f2f36a5cd48db5a80415c661743264d9088c0a05ed\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_19gLdeTipTm4oeKmbtgHgm_JNpjT6dJTF.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 986,
+        "evidence_json": "{\"archive_id\":986,\"observed_metadata\":{\"id\":986,\"nomor\":\"3069\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Area\",\"kelurahan\":\"Sei Rengas Permata\",\"nama_file\":\"drive_1F0lAFHsBgmxvKPZFQYLcLpMYlcLbOTd-.pdf\",\"sha256\":\"22e0f43f8d7625f97f1562a62b42a074d9d4ca847bb0ee92e22707c70fec9b35\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1F0lAFHsBgmxvKPZFQYLcLpMYlcLbOTd-.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 987,
+        "evidence_json": "{\"archive_id\":987,\"observed_metadata\":{\"id\":987,\"nomor\":\"368\",\"tahun\":\"2012\",\"kecamatan\":\"MEDAN PETISAH\",\"kelurahan\":\"SEI SIKAMBING D\",\"nama_file\":\"drive_1dzAz0Fqo91Jjfu-AXrPapnRjd3_X_h6z.pdf\",\"sha256\":\"5c13188a54cd72ac7952e411b4b925a02294766bb0d42834f822431daea7aba0\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1dzAz0Fqo91Jjfu-AXrPapnRjd3_X_h6z.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 988,
+        "evidence_json": "{\"archive_id\":988,\"observed_metadata\":{\"id\":988,\"nomor\":\"3061\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Denai\",\"kelurahan\":\"Binjai\",\"nama_file\":\"drive_1hmL3Y4nHKUJ3LIwztxd9W2lpZQMP4FHk.pdf\",\"sha256\":\"832b796d21191bc75dc10ec9bb7b506258a1b8df00e9796d52841ad773087944\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1hmL3Y4nHKUJ3LIwztxd9W2lpZQMP4FHk.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 989,
+        "evidence_json": "{\"archive_id\":989,\"observed_metadata\":{\"id\":989,\"nomor\":\"3056\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DELI\",\"kelurahan\":\"MABAR\",\"nama_file\":\"drive_1wnHjK0KT_l13bFnTg_Fk2NmGmnhwc6A6.pdf\",\"sha256\":\"1ca60e0948920a8b2a61b96b2c74d80d241b2d4729720df80cf0e26f6a32441d\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1wnHjK0KT_l13bFnTg_Fk2NmGmnhwc6A6.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 990,
+        "evidence_json": "{\"archive_id\":990,\"observed_metadata\":{\"id\":990,\"nomor\":\"3077\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DELI\",\"kelurahan\":\"M A B A R\",\"nama_file\":\"drive_1jGhe3eG-ff1Im3WlqN55429q0WTDab6w.pdf\",\"sha256\":\"fde3b73a91fe454fae59cd661b60764f54e056c6e30dec8c354bcfcd764ca2df\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1jGhe3eG-ff1Im3WlqN55429q0WTDab6w.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 991,
+        "evidence_json": "{\"archive_id\":991,\"observed_metadata\":{\"id\":991,\"nomor\":\"309\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN BARU\",\"kelurahan\":\"PADANG BULAN\",\"nama_file\":\"drive_1cTwhJDy8We4kw6T-Pf3Fy_wWQbOMg6xC.pdf\",\"sha256\":\"b378e1c0186be4757cdcf75f14946a4ccc7b4840b67e46ce8227687bb520afc7\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1cTwhJDy8We4kw6T-Pf3Fy_wWQbOMg6xC.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 992,
+        "evidence_json": "{\"archive_id\":992,\"observed_metadata\":{\"id\":992,\"nomor\":\"3092\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN PETISAH\",\"kelurahan\":\"SEI PUTIH BARAT\",\"nama_file\":\"drive_1CzzD9f3rveCNxjWK6AofdT3cgY1T_Ryx.pdf\",\"sha256\":\"8c65082fb8c6959ec6ec63a72b301be3bb3671b3b26edc0e0c8dfedc0307cdb4\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1CzzD9f3rveCNxjWK6AofdT3cgY1T_Ryx.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 993,
+        "evidence_json": "{\"archive_id\":993,\"observed_metadata\":{\"id\":993,\"nomor\":\"3293\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SUNGGAL\",\"kelurahan\":\"SUNGGAL\",\"nama_file\":\"drive_121Z81Gxzx1OPPBjd08puuV5ZgDgUwlzg.pdf\",\"sha256\":\"8158d939b07087bc9c67e84c5cce37dd8a413103639cb809294147aa57a95add\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_121Z81Gxzx1OPPBjd08puuV5ZgDgUwlzg.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 994,
+        "evidence_json": "{\"archive_id\":994,\"observed_metadata\":{\"id\":994,\"nomor\":\"3100\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN AMPLAS\",\"kelurahan\":\"HARJOSARI II\",\"nama_file\":\"drive_1EEApstqSJwwmaz_4bbKp1mWVyv9Ymz5h.pdf\",\"sha256\":\"e7b98729c14f1241a2bbd48fbdca64d3c3cea6c5fe49d95c25741303416fc7d6\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1EEApstqSJwwmaz_4bbKp1mWVyv9Ymz5h.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 995,
+        "evidence_json": "{\"archive_id\":995,\"observed_metadata\":{\"id\":995,\"nomor\":\"3106\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Sunggal\",\"kelurahan\":\"Babura Sunggal\",\"nama_file\":\"drive_1oO2Qvn_b-0abtRlsdaaLJvUS36sjjFS2.pdf\",\"sha256\":\"1cafb9eeaf110098de6cae377f66293f980fa32176cfb52802fa92da27ecb80f\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1oO2Qvn_b-0abtRlsdaaLJvUS36sjjFS2.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 996,
+        "evidence_json": "{\"archive_id\":996,\"observed_metadata\":{\"id\":996,\"nomor\":\"3112\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Kwala Bekala\",\"nama_file\":\"drive_1hIzdU0nVOJ-uvzIfOFsZ5yCeyoCRoy8Z.pdf\",\"sha256\":\"e09171420c36af30821b3bda2ddd6ac61b4dc291537640e580db0ff56f00d520\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1hIzdU0nVOJ-uvzIfOFsZ5yCeyoCRoy8Z.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 997,
+        "evidence_json": "{\"archive_id\":997,\"observed_metadata\":{\"id\":997,\"nomor\":\"3115\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DENAI\",\"kelurahan\":\"DENAI\",\"nama_file\":\"drive_1CDKUwGbr0bemb6gyz7f87s9Pj7u4TIeM.pdf\",\"sha256\":\"0d1c7dc1e7f7a8501a69e56a3f2ac89a27b49dc11b6144897df5e72b29aea0e4\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1CDKUwGbr0bemb6gyz7f87s9Pj7u4TIeM.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 998,
+        "evidence_json": "{\"archive_id\":998,\"observed_metadata\":{\"id\":998,\"nomor\":\"3118\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DENAI\",\"kelurahan\":\"D E N A I\",\"nama_file\":\"drive_1I5fiL8qZtBd229vNhbIt45-0aaGwPets.pdf\",\"sha256\":\"30df28db8ac1a4e8f8afbe1f366b5671d9dfb1208cdd2611ce00620777d2b9e7\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1I5fiL8qZtBd229vNhbIt45-0aaGwPets.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 999,
+        "evidence_json": "{\"archive_id\":999,\"observed_metadata\":{\"id\":999,\"nomor\":\"231\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SUNGGAL\",\"kelurahan\":\"TANJUNG REJO\",\"nama_file\":\"drive_1NuJBoA07FYXbE0Qd3ulfKZqQzTX2w_Cj.pdf\",\"sha256\":\"f3a8ab4443f57ca589161834a2735d574482cf0b68bfed00045b657d5d1c2cc8\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1NuJBoA07FYXbE0Qd3ulfKZqQzTX2w_Cj.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1000,
+        "evidence_json": "{\"archive_id\":1000,\"observed_metadata\":{\"id\":1000,\"nomor\":\"3125\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Sunggal\",\"kelurahan\":\"Sunggal\",\"nama_file\":\"drive_1X3gMQ-Nc1qlkT-oSfjgyYlLN89NF2LmK.pdf\",\"sha256\":\"948d9d2cd87727e2ec38f422cc2a165d8592950b90a674a6ad59a49e3e9c8fec\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1X3gMQ-Nc1qlkT-oSfjgyYlLN89NF2LmK.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1001,
+        "evidence_json": "{\"archive_id\":1001,\"observed_metadata\":{\"id\":1001,\"nomor\":\"33\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DELI\",\"kelurahan\":\"TITI PAPAN\",\"nama_file\":\"drive_1LqHMRp-TOKuFGPPVvKRf8my-qHDBZuI2.pdf\",\"sha256\":\"9241dae4d9d3e47c5545de7f51418c21033eb996bf901b73d535b6359f166fdb\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1LqHMRp-TOKuFGPPVvKRf8my-qHDBZuI2.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1002,
+        "evidence_json": "{\"archive_id\":1002,\"observed_metadata\":{\"id\":1002,\"nomor\":\"3140\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN\",\"kelurahan\":\"PUSAT PASAR\",\"nama_file\":\"drive_1N_4K7EpiynsP6xXih5mf-lLXwmNAt7LG.pdf\",\"sha256\":\"bb7ea9c5f52486af8b738d9f01f0a509963753975e98ae59bdc2b786dcc30238\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1N_4K7EpiynsP6xXih5mf-lLXwmNAt7LG.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1003,
+        "evidence_json": "{\"archive_id\":1003,\"observed_metadata\":{\"id\":1003,\"nomor\":\"3444\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN BARAT\",\"kelurahan\":\"SEI AGUL\",\"nama_file\":\"drive_1S0x4kcpJst4txjsUTG_lwLHws6dhJf_6.pdf\",\"sha256\":\"8bfb86adae61e5557b61449c52c2d387e92c8710f9ef1b20deb6e88bdd3509bf\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1S0x4kcpJst4txjsUTG_lwLHws6dhJf_6.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1004,
+        "evidence_json": "{\"archive_id\":1004,\"observed_metadata\":{\"id\":1004,\"nomor\":\"346\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Gedung Johor\",\"nama_file\":\"drive_1Kx6XH9sbpdibZAzAF8ZlUP_B5nZRDEEP.pdf\",\"sha256\":\"2595507d5a053a53f76b086e3a9330f68d7aabad465afd7552ae1d407d03a750\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1Kx6XH9sbpdibZAzAF8ZlUP_B5nZRDEEP.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1005,
+        "evidence_json": "{\"archive_id\":1005,\"observed_metadata\":{\"id\":1005,\"nomor\":\"3493\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Sunggal\",\"kelurahan\":\"Sei Sekambing B\",\"nama_file\":\"drive_1j9lCB-Pp2gHo7wQ9MyetCmazjmt0oNCw.pdf\",\"sha256\":\"049daa82b4f4d7816d7138852635a5627e6c34e8c6fb7f658ec2dcdaeeaafde2\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1j9lCB-Pp2gHo7wQ9MyetCmazjmt0oNCw.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1006,
+        "evidence_json": "{\"archive_id\":1006,\"observed_metadata\":{\"id\":1006,\"nomor\":\"3151\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SUNGGAL\",\"kelurahan\":\"S U N G G A L\",\"nama_file\":\"drive_1Q1ApgBsvlS54wMqZQpRhiqetGUBwPUYe.pdf\",\"sha256\":\"b6cecd9447d4285775f71e6b6414e3bd5c0a88d6fcd8a5f722502bce1d91971f\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1Q1ApgBsvlS54wMqZQpRhiqetGUBwPUYe.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1007,
+        "evidence_json": "{\"archive_id\":1007,\"observed_metadata\":{\"id\":1007,\"nomor\":\"3252\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN BARAT\",\"kelurahan\":\"KESAWAN\",\"nama_file\":\"drive_1b_aNroaJ0DaeKfeQ5oN3wiWF2trWT76j.pdf\",\"sha256\":\"75b1fe61cde9cfa5c8bc0b108ae75c047c48db2549296dce3fa9d09d761cb092\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1b_aNroaJ0DaeKfeQ5oN3wiWF2trWT76j.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1008,
+        "evidence_json": "{\"archive_id\":1008,\"observed_metadata\":{\"id\":1008,\"nomor\":\"3157\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Baru\",\"kelurahan\":\"Babura\",\"nama_file\":\"drive_1ZGpZJxzMsHyl-rHcLodqc-udN4kKwDNh.pdf\",\"sha256\":\"03065753840da7ef83352a33aa9d2940a89d7bcd60c7c70d9dbe824eeaeaa54c\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1ZGpZJxzMsHyl-rHcLodqc-udN4kKwDNh.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1009,
+        "evidence_json": "{\"archive_id\":1009,\"observed_metadata\":{\"id\":1009,\"nomor\":\"3159\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DENAI\",\"kelurahan\":\"MEDAN TENGGARA\",\"nama_file\":\"drive_1P0l6MJ9mJZoSTyGBclqaVYoyOOQgZul1.pdf\",\"sha256\":\"13759870a52238873ea7b9d50f5f8e4bd17a15d3095d4ea06a6cb55793f32981\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1P0l6MJ9mJZoSTyGBclqaVYoyOOQgZul1.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1010,
+        "evidence_json": "{\"archive_id\":1010,\"observed_metadata\":{\"id\":1010,\"nomor\":\"361\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN AMPLAS\",\"kelurahan\":\"BANGUN MULIA\",\"nama_file\":\"drive_17ZY_5CzU6zI0hoiaMfywSVfCxrzeX64Z.pdf\",\"sha256\":\"214220a28a2244c8645988e295cb2f129eaf23b843068440f8f344f2bc161524\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_17ZY_5CzU6zI0hoiaMfywSVfCxrzeX64Z.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1011,
+        "evidence_json": "{\"archive_id\":1011,\"observed_metadata\":{\"id\":1011,\"nomor\":\"3163\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Gedung Johor\",\"nama_file\":\"drive_1XtOmqTh05dlIDIEQizrPHUkJb2s90ljY.pdf\",\"sha256\":\"76750442f6544aca1e465bf0478a39c48e4e6f63d8efc5ceb85315a8e63a745d\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1XtOmqTh05dlIDIEQizrPHUkJb2s90ljY.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1012,
+        "evidence_json": "{\"archive_id\":1012,\"observed_metadata\":{\"id\":1012,\"nomor\":\"3166\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Tembung\",\"kelurahan\":\"Bantan\",\"nama_file\":\"drive_1iKEnTarvJa6uH28CedshSoOBDW79heCX.pdf\",\"sha256\":\"46ada2443d717d38c1b3bc92a42ddf28889bbf68753fe7f123d505bb345cd8d5\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1iKEnTarvJa6uH28CedshSoOBDW79heCX.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1013,
+        "evidence_json": "{\"archive_id\":1013,\"observed_metadata\":{\"id\":1013,\"nomor\":\"3186\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Petisah\",\"kelurahan\":\"Petisah Tengah\",\"nama_file\":\"drive_11bs5kZRx1ZWyyWpG1HyjXpn1bVdM1qZA.pdf\",\"sha256\":\"f8f8c23869e497a874ee6fe6eeac798cec4cce250108198f8e38f4c8e6249b0f\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_11bs5kZRx1ZWyyWpG1HyjXpn1bVdM1qZA.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1014,
+        "evidence_json": "{\"archive_id\":1014,\"observed_metadata\":{\"id\":1014,\"nomor\":\"3196\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN D E N A I\",\"kelurahan\":\"TEGAL SARI MANDALA II\",\"nama_file\":\"drive_1-W-iOO4JZrgsLIDvZ7xyPmStnuavHIkL.pdf\",\"sha256\":\"1c3d9a5519fa702b568d8b96f68eff52614478e6a3a763bcc7bac46b44ca7ba0\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1-W-iOO4JZrgsLIDvZ7xyPmStnuavHIkL.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1015,
+        "evidence_json": "{\"archive_id\":1015,\"observed_metadata\":{\"id\":1015,\"nomor\":\"3697\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Marelan\",\"kelurahan\":\"Rengas Pulau\",\"nama_file\":\"drive_1DJW9V24siiSGhcXeUdUbfV3bqv3LRGWF.pdf\",\"sha256\":\"b08a6c9ca34164c7bbc574995f8191f68549f411a55cda37f774cdb93d876bc5\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1DJW9V24siiSGhcXeUdUbfV3bqv3LRGWF.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1016,
+        "evidence_json": "{\"archive_id\":1016,\"observed_metadata\":{\"id\":1016,\"nomor\":\"308\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN AREA\",\"kelurahan\":\"SEI RENGAS PERMATA\",\"nama_file\":\"drive_1fhbY0Fd1yZGBe77jxiKEcutdBCnaqbtt.pdf\",\"sha256\":\"2b6913c6ca809c3b632ceaeca26a72b225b587c80242593a4be1f6feaab4f826\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1fhbY0Fd1yZGBe77jxiKEcutdBCnaqbtt.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1017,
+        "evidence_json": "{\"archive_id\":1017,\"observed_metadata\":{\"id\":1017,\"nomor\":\"3201\",\"tahun\":\"2011\",\"kecamatan\":\"Medan -15\",\"kelurahan\":\"Pusat Pasar\",\"nama_file\":\"drive_1luPfE9SJPSNUqbSFomfzU-KSAQM2228t.pdf\",\"sha256\":\"9fb2a6d0ed7d4dba49676b77f7fa71c50a42b58d6c995c9c26cc9f5488f7723f\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1luPfE9SJPSNUqbSFomfzU-KSAQM2228t.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1018,
+        "evidence_json": "{\"archive_id\":1018,\"observed_metadata\":{\"id\":1018,\"nomor\":\"3202\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SELAYANG\",\"kelurahan\":\"PADANG BULAN SELAYANG I\",\"nama_file\":\"drive_1-LsJbS9aouN-fPeVrXzd0DXm7SoKq95k.pdf\",\"sha256\":\"04e31c38b16877f4f7690d8d84d22efe4ea60b0ead6d01f59b7be0f33767f0f5\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1-LsJbS9aouN-fPeVrXzd0DXm7SoKq95k.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1019,
+        "evidence_json": "{\"archive_id\":1019,\"observed_metadata\":{\"id\":1019,\"nomor\":\"3204\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Kwala Bekala\",\"nama_file\":\"drive_112YDME85ae2Cg7s5OCmOUpb7FmQHzIoM.pdf\",\"sha256\":\"0dec6305ce5c89539f532d1096979ce3f64e0a71bb33360ae47ed0b9b8712c91\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_112YDME85ae2Cg7s5OCmOUpb7FmQHzIoM.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1020,
+        "evidence_json": "{\"archive_id\":1020,\"observed_metadata\":{\"id\":1020,\"nomor\":\"3205\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Timur\",\"kelurahan\":\"Gaharu\",\"nama_file\":\"drive_1uxv9orS_Eca3uHX1rLURiSIxeB7o4-Oe.pdf\",\"sha256\":\"338ea29e6db5eca663f67eabce33f38af6c83ab2c61583dbeb7ee2f446815b07\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1uxv9orS_Eca3uHX1rLURiSIxeB7o4-Oe.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1021,
+        "evidence_json": "{\"archive_id\":1021,\"observed_metadata\":{\"id\":1021,\"nomor\":\"620\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Timur\",\"kelurahan\":\"P.Brayan Bengkel\",\"nama_file\":\"drive_1TB7S-QoZeYKv9fdpTBxPQ9P_RyNW8_4b.pdf\",\"sha256\":\"dfce64e3dd6cdde041ec49112bdda01f3a60730b1cde5e0ffdb1492d01ac7e17\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1TB7S-QoZeYKv9fdpTBxPQ9P_RyNW8_4b.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1022,
+        "evidence_json": "{\"archive_id\":1022,\"observed_metadata\":{\"id\":1022,\"nomor\":\"3212\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Labuhan\",\"kelurahan\":\"Pekan Labuhan\",\"nama_file\":\"drive_1gyuz_LnrMDN41-wg7Z3IzUfT7J5J5Clr.pdf\",\"sha256\":\"3bec4aaa8ee8a5ff37e7e4c92ef9eaece08b9536c8f3d40e945df67d5ff5ab27\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1gyuz_LnrMDN41-wg7Z3IzUfT7J5J5Clr.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1023,
+        "evidence_json": "{\"archive_id\":1023,\"observed_metadata\":{\"id\":1023,\"nomor\":\"3213\",\"tahun\":\"2011\",\"kecamatan\":\"Medan\",\"kelurahan\":\"Sudirejo I\",\"nama_file\":\"drive_1gEAGSIWcV7z-5rZIE4w5ITNki7Dfddab.pdf\",\"sha256\":\"1c4de0cdb7106c796b7229f11114885b90493c4550650665e3a227ea34bd2378\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1gEAGSIWcV7z-5rZIE4w5ITNki7Dfddab.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1024,
+        "evidence_json": "{\"archive_id\":1024,\"observed_metadata\":{\"id\":1024,\"nomor\":\"3215\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Johor\",\"kelurahan\":\"Kedai Durian\",\"nama_file\":\"drive_1xgrCHlnWLfkLHBddCf7BxXkZovS0u6dR.pdf\",\"sha256\":\"58a7ca5f9e0c0c4fb07f87252c588607f253fa17e4e338cc2cc8fcc0e40a76ac\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1xgrCHlnWLfkLHBddCf7BxXkZovS0u6dR.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1025,
+        "evidence_json": "{\"archive_id\":1025,\"observed_metadata\":{\"id\":1025,\"nomor\":\"3220\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Perjuangan\",\"kelurahan\":\"Pahlawan\",\"nama_file\":\"drive_1mSjM1xw_eFbxbgrBNK666L1ST7d3m4DK.pdf\",\"sha256\":\"77460527c15607c0879d66bc12dad81155427646b299b89792ad3fc910f0d5e3\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1mSjM1xw_eFbxbgrBNK666L1ST7d3m4DK.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1026,
+        "evidence_json": "{\"archive_id\":1026,\"observed_metadata\":{\"id\":1026,\"nomor\":\"3223\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TUNTUNGAN\",\"kelurahan\":\"SIMPANG SELAYANG\",\"nama_file\":\"drive_1ujrgQR1E6KpQb0xFb8ngpt8sgEFSBJWK.pdf\",\"sha256\":\"adf207c4b1625a5fad73cc4f320effd8314d4f1e5c55a2d8a454900fcfe25dcf\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1ujrgQR1E6KpQb0xFb8ngpt8sgEFSBJWK.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1027,
+        "evidence_json": "{\"archive_id\":1027,\"observed_metadata\":{\"id\":1027,\"nomor\":\"3228\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Perjuangan\",\"kelurahan\":\"Sei Kerah Hulu\",\"nama_file\":\"drive_1_Hv_j9PeOFkKZexIl_ZwAv1zyU4_N61S.pdf\",\"sha256\":\"5a3bd0099baf364369cd2118a412dd75787fd5755d086e3710d781eb31e589e2\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1_Hv_j9PeOFkKZexIl_ZwAv1zyU4_N61S.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1028,
+        "evidence_json": "{\"archive_id\":1028,\"observed_metadata\":{\"id\":1028,\"nomor\":\"3229\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Tembung\",\"kelurahan\":\"Sidorejo\",\"nama_file\":\"drive_1QZFYoH_kKrGZkWmnznnkMaJl2SG1wylB.pdf\",\"sha256\":\"1e5d5bd89dd91fc620e141b9f359353ffe97d63a6621e0dbeff8cd0d7ee1ce2d\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1QZFYoH_kKrGZkWmnznnkMaJl2SG1wylB.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1029,
+        "evidence_json": "{\"archive_id\":1029,\"observed_metadata\":{\"id\":1029,\"nomor\":\"3231\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DELI\",\"kelurahan\":\"M A B A R\",\"nama_file\":\"drive_1LW304SsyTRg_Wl9PVBAU2rYagKQYDTBL.pdf\",\"sha256\":\"e780b3c73fcba788a77b46042644b76009055c09677c6d40bb0eead580239236\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1LW304SsyTRg_Wl9PVBAU2rYagKQYDTBL.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1030,
+        "evidence_json": "{\"archive_id\":1030,\"observed_metadata\":{\"id\":1030,\"nomor\":\"3232\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN DELI\",\"kelurahan\":\"MABAR\",\"nama_file\":\"drive_1ljR2diDXDgxPJXhkgIMrLamHrF3NM4C7.pdf\",\"sha256\":\"97dbee25bbe7788a8058d561572612d27347e88130302e6057bc1c074436c653\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1ljR2diDXDgxPJXhkgIMrLamHrF3NM4C7.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1031,
+        "evidence_json": "{\"archive_id\":1031,\"observed_metadata\":{\"id\":1031,\"nomor\":\"3233\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SUNGGAL\",\"kelurahan\":\"TANJUNG REJO\",\"nama_file\":\"drive_1mgAzpcE-GTzzxTlwxKVI1MBp0T1HrogG.pdf\",\"sha256\":\"4da523863221ea39950d965b096e28c380d4419f9f084b46ca50ae99e9f85c8f\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1mgAzpcE-GTzzxTlwxKVI1MBp0T1HrogG.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1032,
+        "evidence_json": "{\"archive_id\":1032,\"observed_metadata\":{\"id\":1032,\"nomor\":\"3235\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SUNGGAL\",\"kelurahan\":\"TANJUNG REJO\",\"nama_file\":\"drive_1vGCJBhvh6FCYr7QiByZTjKMF1LhZ6QY8.pdf\",\"sha256\":\"5ad58b88b7291c4a398593ae84fe1b14d61435fc60af51c0476ba785fe1178e4\"},\"evidence\":\"incident-last-readback.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\"],\"physical_hash_matches\":[\"drive_1vGCJBhvh6FCYr7QiByZTjKMF1LhZ6QY8.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1033,
+        "evidence_json": "{\"archive_id\":1033,\"observed_metadata\":{\"nomor\":\"3236\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN JOHOR\",\"kelurahan\":\"KWALA BEKALA\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1033,\"sha256\":\"6fb0f4658c2ceea86e1957b34e47b0376cc92491fe6ff193d810d2c7d0155cb3\",\"metadata\":{\"nomor\":\"3236\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN JOHOR\",\"kelurahan\":\"KWALA BEKALA\"},\"source_name\":\"3236_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"1jqbhR5Y_Bu70Ifst3AXzYcLJEGLbQ2dk\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_1jqbhR5Y_Bu70Ifst3AXzYcLJEGLbQ2dk.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1034,
+        "evidence_json": "{\"archive_id\":1034,\"observed_metadata\":{\"nomor\":\"3241\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TUNTUNGAN\",\"kelurahan\":\"SIMALINGKAR B\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1034,\"sha256\":\"c90268faf4335a130ae671e19714bec759f6b2572743e856eb7aaaa088a91d5f\",\"metadata\":{\"nomor\":\"3241\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TUNTUNGAN\",\"kelurahan\":\"SIMALINGKAR B\"},\"source_name\":\"3241_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"1qLYpW5M9TyS3O3ewpQEvyHNtajL7LTGM\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_1qLYpW5M9TyS3O3ewpQEvyHNtajL7LTGM.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1035,
+        "evidence_json": "{\"archive_id\":1035,\"observed_metadata\":{\"nomor\":\"3244\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SELAYANG\",\"kelurahan\":\"PADANG BULAN SELAYANG II\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1035,\"sha256\":\"538249a0d1625c2764c6d1ece9ac546c22aab9fb14ffb84715604b8a35729958\",\"metadata\":{\"nomor\":\"3244\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN SELAYANG\",\"kelurahan\":\"PADANG BULAN SELAYANG II\"},\"source_name\":\"3244_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"1wv6ol1Z11tpMBtxnOplZDrxYWbp5fyYw\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_1wv6ol1Z11tpMBtxnOplZDrxYWbp5fyYw.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1036,
+        "evidence_json": "{\"archive_id\":1036,\"observed_metadata\":{\"nomor\":\"3247\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN JOHOR\",\"kelurahan\":\"KWALA BEKALA\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1036,\"sha256\":\"19eaaa47fbd1d0beaf0ea21c4672633dc5f64fad0fa88e0c5c199f2086245ab1\",\"metadata\":{\"nomor\":\"3247\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN JOHOR\",\"kelurahan\":\"KWALA BEKALA\"},\"source_name\":\"3247_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"151XtzFcIs-ELLqsXS5uWQeUeCfuUujTY\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_151XtzFcIs-ELLqsXS5uWQeUeCfuUujTY.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1037,
+        "evidence_json": "{\"archive_id\":1037,\"observed_metadata\":{\"nomor\":\"3252\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Sunggal\",\"kelurahan\":\"Sunggal\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1037,\"sha256\":\"764dd54831230602a57e45a9ffdbb1b474d6acd1a17b53f3c3bb704b39d0d883\",\"metadata\":{\"nomor\":\"3252\",\"tahun\":\"2011\",\"kecamatan\":\"Medan Sunggal\",\"kelurahan\":\"Sunggal\"},\"source_name\":\"3252_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"1m-OYQK2yW9nJ6dSRXGLjzA7x3Uu51yRI\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_1m-OYQK2yW9nJ6dSRXGLjzA7x3Uu51yRI.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1038,
+        "evidence_json": "{\"archive_id\":1038,\"observed_metadata\":{\"nomor\":\"324\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TEMBUNG\",\"kelurahan\":\"SIDOREJO HILIR\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1038,\"sha256\":\"cace1b18ece248ad8b07843fee2f2d872ec748a5e495fbae93296684580f864c\",\"metadata\":{\"nomor\":\"324\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN TEMBUNG\",\"kelurahan\":\"SIDOREJO HILIR\"},\"source_name\":\"3249_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"19SHkKAy3FU4G6vG7obD06tkRMFrvuq-b\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_19SHkKAy3FU4G6vG7obD06tkRMFrvuq-b.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1039,
+        "evidence_json": "{\"archive_id\":1039,\"observed_metadata\":{\"nomor\":\"3251\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN HELVETIA\",\"kelurahan\":\"HELVETIA TENGAH\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1039,\"sha256\":\"3fcd51934dab92a60b39c92b2a6a43fac8930374fe47982b0a6ec58c3e501045\",\"metadata\":{\"nomor\":\"3251\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN HELVETIA\",\"kelurahan\":\"HELVETIA TENGAH\"},\"source_name\":\"3251_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"1BBkD2qimcH9xfs3Scs4uixhFzUY1wbld\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_1BBkD2qimcH9xfs3Scs4uixhFzUY1wbld.pdf\"],\"file_verified\":true}"
+    },
+    {
+        "archive_id": 1040,
+        "evidence_json": "{\"archive_id\":1040,\"observed_metadata\":{\"nomor\":\"3254\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN AREA\",\"kelurahan\":\"PANDAU HULU II\"},\"ledger_evidence\":{\"status\":\"imported\",\"archive_id\":1040,\"sha256\":\"59273198c50b021f5197bcf5e52703dd8dd070b93c8f129f74fbf02807554bf3\",\"metadata\":{\"nomor\":\"3254\",\"tahun\":\"2011\",\"kecamatan\":\"MEDAN AREA\",\"kelurahan\":\"PANDAU HULU II\"},\"source_name\":\"3254_2011.pdf\",\"ocr_provider\":\"luna-live\"},\"source_id\":\"1pl911v5ioxtdlFRv2SyKi5o-0LvPaNse\",\"evidence\":\"data-ledger-private.json\",\"unknown_fields\":[\"pengunggah\",\"status\",\"status_pinjam\",\"peminjam\",\"peminjam_user_id\",\"tanggal_pinjam\",\"durasi_pinjam\",\"keperluan\",\"created_at\",\"updated_at\",\"nama_file\"],\"physical_hash_matches\":[\"drive_1pl911v5ioxtdlFRv2SyKi5o-0LvPaNse.pdf\"],\"file_verified\":true}"
+    }
+]

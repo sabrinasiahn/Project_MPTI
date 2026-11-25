@@ -1,0 +1,23 @@
+/* ===== Sidebar: area profil yang bisa diklik ===== */
+.side__user a.side__me{width:auto;height:auto;flex:1;min-width:0;display:flex;align-items:center;gap:.7rem;padding:.25rem;margin:-.25rem;border-radius:10px;color:inherit;text-decoration:none;transition:background .15s}
+.side__user a.side__me:hover{background:rgba(255,255,255,.1);color:#fff}
+.avatar{overflow:hidden;color:#fff}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ===== Halaman profil ===== */
+.pf{display:grid;grid-template-columns:300px 1fr;gap:1.4rem;align-items:start}
+.pf-card{text-align:center}
+.pf-photo{position:relative;width:132px;height:132px;margin:.2rem auto 1rem}
+.pf-photo .avatar-xl{width:132px;height:132px;border-radius:50%;overflow:hidden;background:var(--rust);color:#fff;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:2.6rem;border:4px solid #fff;box-shadow:0 6px 18px rgba(18,53,90,.18)}
+.pf-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.pf-cam{position:absolute;right:2px;bottom:4px;width:38px;height:38px;border-radius:50%;border:3px solid #fff;background:var(--gold);color:var(--navy-950);display:grid;place-items:center;cursor:pointer;transition:transform .15s}
+.pf-cam:hover{transform:scale(1.08)}
+.pf-name{font-family:var(--f-display);font-size:1.3rem;font-weight:800;color:var(--navy-800);margin:0;word-break:break-word}
+.pf-role{color:var(--muted);font-size:.88rem;margin:.15rem 0 .2rem}
+.pf-badge{display:inline-block;background:#eaf5d9;color:#35590f;font-weight:700;font-size:.75rem;border-radius:99px;padding:.25rem .7rem;margin-top:.4rem}
+.pf-actions{display:flex;flex-direction:column;gap:.5rem;margin-top:1rem}
+.pf-actions[hidden]{display:none}
+.pf-note{font-size:.76rem;color:var(--muted);margin-top:.9rem}
+.pf-form .form-control[readonly]{background:var(--paper);color:var(--muted)}
+.pf-sec{display:flex;align-items:center;gap:.5rem;font-size:1.05rem;font-weight:700;color:var(--navy-800);margin:0 0 1rem}
+@media (max-width:991px){.pf{grid-template-columns:1fr}}

@@ -1,0 +1,394 @@
+[
+  {
+    "id": 13,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_301_2019_1781124074.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 14,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_243_2011_1782752025.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 15,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_297_2011_1782752115.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 16,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_207_2011_1782752288.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 17,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_479_2011_1782752378.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 18,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_590_2011_1782752451.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 19,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_657_2011_1782752524.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 20,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_743_2011_1782752585.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 21,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_816_2011_1782752651.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 22,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_986_2011_1782752709.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 23,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1071_2011_1782752778.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 24,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1173_2011_1782752852.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 25,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1246_2011_1782752893.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 26,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1379_2011_1782752999.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 27,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1447_2011_1782753050.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 28,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_2361_2011_1782753136.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 29,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_3302_2011_1782753224.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 30,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_4131_2011_1782753307.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 31,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_4237_2011_1782753377.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 32,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_67_2014_1782753473.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 33,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_565_2014_1782753537.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 34,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_883_2014_1782753584.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 35,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1161_2014_1782753641.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 36,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_2079_2014_1782753693.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 37,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_3520_2014_1782753751.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 38,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_4221_2014_1782753804.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 39,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_300_2015_1782753866.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 40,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_900_2015_1782753912.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 41,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_2616_2015_1782753980.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 42,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_3113_2015_1782754032.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 43,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_4340_2015_1782754090.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 44,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1906_2017_1782754171.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 45,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_2774_2017_1782754225.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 46,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_3203_2017_1782754286.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 47,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_3354_2017_1782754344.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 48,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_73_2018_1782754402.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 49,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_218_2018_1782754449.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 50,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1737_2018_1782754516.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 51,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_2042_2018_1782754569.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 52,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_60_2019_1782754623.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 53,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_299_2019_1782754667.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 54,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_564_2019_1782754737.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 55,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1048_2019_1782754799.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 56,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_740_2025_1782754859.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 58,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1139_2025_1782793149.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 59,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_1147_2025_1782793203.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 60,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_951_2025_1782793252.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 61,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_600_2025_1782793303.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  },
+  {
+    "id": 62,
+    "table": "arsips",
+    "classification": "active",
+    "path": "arsip-BPN/storage/app/public/arsip/PBT_309_2025_1782793358.pdf",
+    "status": "historical_missing",
+    "sha256": null
+  }
+]
