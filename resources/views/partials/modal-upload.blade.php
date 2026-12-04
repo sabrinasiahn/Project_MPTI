@@ -8,17 +8,17 @@
             <div class="modal-body">
                 <form id="formUpload" enctype="multipart/form-data">
                     @csrf
-                    <div class="row g-3 mb-3">
-                        <div class="col-md-6"><label class="lbl">Nomor PBT</label><input type="text" class="form-control" name="nomor" required></div>
-                        <div class="col-md-6"><label class="lbl">Tahun</label><input type="number" class="form-control" name="tahun" required></div>
-                        <div class="col-md-6"><label class="lbl">Kecamatan</label><input type="text" class="form-control" name="kecamatan" required></div>
-                        <div class="col-md-6"><label class="lbl">Kelurahan</label><input type="text" class="form-control" name="kelurahan" required></div>
-                    </div>
                     <div class="mb-3">
                         <label class="lbl">File dokumen (PDF atau gambar, maks. 5 MB)</label>
                         <input type="file" class="form-control" name="file" id="filePBT" accept="application/pdf, image/*" required>
                     </div>
                     <div id="previewContainer"><iframe id="pdfPreview" title="Pratinjau dokumen"></iframe></div>
+                     <div class="row g-3 mb-3">
+                        <div class="col-md-6"><label class="lbl">Nomor PBT</label><input type="text" class="form-control" name="nomor" required></div>
+                        <div class="col-md-6"><label class="lbl">Tahun</label><input type="number" class="form-control" name="tahun" required></div>
+                        <div class="col-md-6"><label class="lbl">Kecamatan</label><input type="text" class="form-control" name="kecamatan" required></div>
+                        <div class="col-md-6"><label class="lbl">Kelurahan</label><input type="text" class="form-control" name="kelurahan" required></div>
+                    </div>
                     <button type="submit" class="btn-gold w-100 py-3" id="btnSubmit"><i class="bi bi-upload me-2"></i>Simpan berkas</button>
                 </form>
             </div>
